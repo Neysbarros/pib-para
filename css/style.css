@@ -1954,6 +1954,37 @@ body.acess-reduce-motion * {
 .product-page .pib-municipal-info-title { color: var(--ink); }
 .product-page .pib-municipal-info-title i,
 .product-page .pib-municipal-panel-action { color: var(--primary); }
+.trimestral-page .trimestral-methodology {
+  padding: 1.35rem;
+  border: 1px solid #dce8e2;
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: 0 12px 36px rgba(17, 65, 50, 0.08);
+}
+.trimestral-methodology-heading { display: flex; align-items: center; gap: 0.65rem; color: var(--primary); }
+.trimestral-methodology-heading i { font-size: 1.3rem; }
+.trimestral-methodology-heading h2 { margin: 0; color: var(--ink); font-size: 1.2rem; font-weight: 700; }
+.trimestral-methodology > p { margin: 0.75rem 0 1rem; color: #405b52; font-size: 0.9rem; line-height: 1.5; }
+.trimestral-methodology-links { display: grid; gap: 0.5rem; }
+.trimestral-methodology-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border: 1px solid #dce8e2;
+  border-radius: 10px;
+  color: var(--primary);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.trimestral-methodology-links a:hover,
+.trimestral-methodology-links a:focus-visible { border-color: var(--primary); background: var(--surface-soft); }
+.trimestral-methodology-links small { display: block; margin-top: 0.15rem; color: #526b61; font-size: 0.75rem; font-weight: 400; }
+@media (min-width: 768px) {
+  .trimestral-methodology-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 1399.98px) {
   .product-page .pib-municipal-content-section > .container {
     width: min(calc(100% - 1.5rem), 1140px);
