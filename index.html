@@ -274,86 +274,52 @@
          - data-bs-ride="carousel": inicia automaticamente ao carregar a página
          - data-bs-interval="5000": tempo em ms entre transições (5 segundos) -->
 
-    <!-- Indicadores (bolinhas) -->
     <div class="carousel-indicators">
-      <button type="button" data-bs-target="#newsCarousel" data-bs-slide-to="0" class="active" aria-current="true"
-        aria-label="Notícia 1"></button>
+      <button type="button" data-bs-target="#newsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Notícia 1"></button>
       <button type="button" data-bs-target="#newsCarousel" data-bs-slide-to="1" aria-label="Notícia 2"></button>
+      <button type="button" data-bs-target="#newsCarousel" data-bs-slide-to="2" aria-label="Notícia 3"></button>
     </div>
 
-    <!-- Slides do carrossel -->
     <div class="carousel-inner">
-
-      <!-- SLIDE 1 -->
       <div class="carousel-item active">
-        <!-- Item ativo do carrossel (primeiro slide sempre tem class="active") -->
-
-        <img src="img/pib_crescimento_para.png" class="d-block w-100 carousel-image"
-          alt="PIB do Pará cresce 7,85% no terceiro trimestre de 2025">
-        <!-- Imagem de fundo do slide
-             - d-block: display block
-             - w-100: largura 100%
-             - carousel-image: classe personalizada para ajustes no CSS -->
-
+        <img src="img/pib_crescimento_para.png" class="d-block w-100 carousel-image" alt="">
         <div class="carousel-overlay"></div>
-        <!-- Overlay escuro sobre a imagem para melhorar legibilidade do texto -->
-
         <div class="carousel-caption d-flex flex-column justify-content-center h-100">
-          <!-- Container do conteúdo do slide
-               - carousel-caption: classe Bootstrap para legendas
-               - d-flex flex-column: Flexbox em coluna
-               - justify-content-center: centraliza verticalmente
-               - h-100: altura 100% -->
-
           <div class="carousel-content">
-            <span class="carousel-date">03 de março de 2026</span>
-            <!-- Data da notícia -->
-
-            <h2 class="carousel-title">PIB do Pará cresce 7,85% no terceiro trimestre de 2025 e supera média nacional
-            </h2>
-            <!-- Título da notícia -->
-
-            <a href="https://www.fapespa.pa.gov.br/2026/03/03/pib-do-para-cresce-785-no-terceiro-trimestre-de-2025-e-supera-media-nacional/"
-              target="_blank" rel="noopener noreferrer" class="btn btn-light btn-lg mt-3">
-              Leia mais <i class="bi bi-arrow-right"></i>
+            <span class="carousel-date">13 de novembro de 2026</span>
+            <h2 class="carousel-title">PIB do Pará cresce 4,1% e supera média nacional com destaque à agropecuária</h2>
+            <a href="https://www.fapespa.pa.gov.br/2026/11/13/pib-do-para-cresce-41-e-supera-media-nacional-com-destaque-a-agropecuaria/" target="_blank" rel="noopener noreferrer" class="btn btn-light btn-lg mt-3">
+              Leia mais <i class="bi bi-arrow-right" aria-hidden="true"></i>
             </a>
-            <!-- Botão que leva para a página da notícia
-                 - target="_blank": abre em nova aba
-                 - bi bi-arrow-right: ícone de seta do Bootstrap Icons -->
           </div>
         </div>
       </div>
-
-      <!-- SLIDE 2 -->
       <div class="carousel-item">
-        <!-- Segundo slide do carrossel -->
-
-        <img src="img/novos_produtos_economia.png" class="d-block w-100 carousel-image"
-          alt="Fapespa apresenta novos produtos estatísticos sobre a economia do Pará">
-        <!-- Imagem de fundo do segundo slide -->
-
+        <img src="img/novos_produtos_economia.png" class="d-block w-100 carousel-image" alt="">
         <div class="carousel-overlay"></div>
-        <!-- Overlay escuro sobre a imagem para melhorar legibilidade do texto -->
-
         <div class="carousel-caption d-flex flex-column justify-content-center h-100">
-          <!-- Container do conteúdo do slide -->
-
           <div class="carousel-content">
-            <span class="carousel-date">29 de dezembro de 2025</span>
-            <!-- Data da notícia -->
-
-            <h2 class="carousel-title">Fapespa apresenta novos produtos estatísticos sobre a economia do Pará</h2>
-            <!-- Título da notícia -->
-
-            <a href="https://www.fapespa.pa.gov.br/2025/12/19/fapespa-apresenta-novos-produtos-estatisticos-sobre-a-economia-do-para/"
-              target="_blank" rel="noopener noreferrer" class="btn btn-light btn-lg mt-3">
-              Leia mais <i class="bi bi-arrow-right"></i>
+            <span class="carousel-date">6 de novembro de 2026</span>
+            <h2 class="carousel-title">IV Seminário de Contas Regionais e Bioeconomia da Amazônia reúne em Santarém quatro trilhas de debate</h2>
+            <a href="https://www.fapespa.pa.gov.br/2026/11/06/iv-seminario-de-contas-regionais-e-bioeconomia-da-amazonia-reune-em-santarem-quatro-trilhas-de-debate/" target="_blank" rel="noopener noreferrer" class="btn btn-light btn-lg mt-3">
+              Leia mais <i class="bi bi-arrow-right" aria-hidden="true"></i>
             </a>
-            <!-- Botão que leva para a página da notícia no site da FAPESPA -->
           </div>
         </div>
       </div>
-
+      <div class="carousel-item">
+        <img src="img/capa-pib.png" class="d-block w-100 carousel-image" alt="">
+        <div class="carousel-overlay"></div>
+        <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+          <div class="carousel-content">
+            <span class="carousel-date">7 de outubro de 2026</span>
+            <h2 class="carousel-title">PIB do Pará tem desempenho superior ao nacional no segundo trimestre</h2>
+            <a href="https://www.fapespa.pa.gov.br/2026/10/07/pib-do-para-tem-desempenho-superior-ao-nacional-no-segundo-trimestre/" target="_blank" rel="noopener noreferrer" class="btn btn-light btn-lg mt-3">
+              Leia mais <i class="bi bi-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
     </div>
 
     <!-- Controles de navegação (setas) -->
