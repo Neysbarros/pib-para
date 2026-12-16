@@ -1827,7 +1827,7 @@ body.acess-reduce-motion * {
 
   .home-page #newsCarousel,
   .home-page .carousel-image {
-    height: 410px;
+    height: 480px;
   }
 
   .home-page .carousel-content {
@@ -1837,6 +1837,10 @@ body.acess-reduce-motion * {
   .home-page .carousel-date {
     padding: 0.35rem 0.75rem;
     font-size: 0.75rem;
+  }
+
+  .home-page .carousel-title {
+    font-size: clamp(1.4rem, 6vw, 1.8rem);
   }
 
   .home-page .carousel-caption .btn {
