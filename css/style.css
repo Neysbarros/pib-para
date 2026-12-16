@@ -2093,6 +2093,12 @@ body.acess-reduce-motion * {
   box-shadow: 0 12px 36px rgba(17, 65, 50, 0.08);
 }
 
+.news-card time {
+  margin-bottom: 0.75rem;
+  color: #526b61;
+  font-size: 0.85rem;
+}
+
 .news-card h2 {
   margin: 0 0 1.5rem;
   color: var(--ink);
